@@ -1,7 +1,7 @@
 # Histogram Equalization from Scratch
 
 [![tests](https://github.com/ElijioKu14/histogram-equalization-from-scratch/actions/workflows/tests.yml/badge.svg)](https://github.com/ElijioKu14/histogram-equalization-from-scratch/actions/workflows/tests.yml)
-![Python](https://img.shields.io/badge/python-3.9%E2%80%933.13-blue)
+![Python](https://img.shields.io/badge/python-3.10%E2%80%933.13-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 Contrast enhancement written by hand in Python: **global histogram equalization**,
@@ -45,7 +45,7 @@ test suite in `tests/`:
 | Contrast, standard deviation (chelsea) | 32.12 before, 73.66 after |
 | Largest gap between the CDF and the ideal straight line (chelsea) | 0.295 before, 0.010 after |
 | NumPy version vs. pixel-loop version (512 x 512 image) | 97x faster (0.59 ms vs. 57.3 ms), same output |
-| Test suite | 68 tests, run by CI on Python 3.9–3.13 (Linux) and on Windows and macOS |
+| Test suite | 68 tests, run by CI on Python 3.10–3.13 (Linux) and on Windows |
 
 ## How it works
 
@@ -181,7 +181,7 @@ pytest
 
 OpenCV is only a test dependency. Without it, the 19 comparison tests are
 skipped and the other 49 still run. GitHub Actions runs the suite on Python
-3.9–3.13 on Linux, and on Windows and macOS.
+3.10–3.13 on Linux, and on Windows.
 
 ## Limitations and what I'd improve
 

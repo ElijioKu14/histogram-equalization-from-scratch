@@ -9,7 +9,7 @@ description = "Histogram equalization written from scratch: global, color-preser
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "ElijioKu14" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = [
     "numpy>=1.21",
     "pillow>=9.0",
