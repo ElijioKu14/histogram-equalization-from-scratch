@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "histeq-from-scratch"
+version = "1.0.0"
+description = "Histogram equalization written from scratch: global, color-preserving, CLAHE and histogram matching, verified against OpenCV."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "ElijioKu14" }]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.21",
+    "pillow>=9.0",
+    "matplotlib>=3.5",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7",
+    "opencv-python-headless>=4.5",
+]
+
+[project.scripts]
+histeq = "histeq.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["slow: tests that run the pixel-loop reference implementation"]

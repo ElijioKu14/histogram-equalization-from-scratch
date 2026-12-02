@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=7
+# used only by the tests, to check results against OpenCV
+opencv-python-headless>=4.5
